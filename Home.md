@@ -10,8 +10,8 @@
   * **4** - Press to reset the camera to the default orientation
   * **5** - n.a.
   * **6** - n.a.
-  * **7** - n.a.
-  * **8** - n.a.
+  * **7** - With Button 8: Enables TURBO speed mode
+  * **8** - Enables NORMAL speed mode
   * **9** - n.a.
   * **10** - n.a.
   * **11** - n.a.
